@@ -1,0 +1,200 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ======================== */
+/*  Global Reset & Base     */
+/* ======================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+
+body {
+    font-family: 'Fira Code', Consolas, 'Courier New', monospace;
+    background: #1e1e1e;
+    color: #d4d4d4;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* ======================== */
+/*  Custom Scrollbar        */
+/* ======================== */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(121, 121, 121, 0.4);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(100, 100, 100, 0.7);
+}
+
+::-webkit-scrollbar-corner {
+    background: transparent;
+}
+
+/* ======================== */
+/*  Code Line Animations    */
+/* ======================== */
+.code-line-animated {
+    opacity: 0;
+    animation: lineReveal 0.12s ease-out forwards;
+    animation-delay: calc(var(--line-index, 0) * 18ms);
+}
+
+.typing-mode .code-line-animated {
+    animation-delay: calc(var(--line-index, 0) * 55ms);
+}
+
+@keyframes lineReveal {
+    from {
+        opacity: 0;
+        transform: translateX(-3px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* ======================== */
+/*  Cursor Blink            */
+/* ======================== */
+.cursor-blink::after {
+    content: '';
+    display: inline-block;
+    width: 2px;
+    height: 16px;
+    background: #aeafad;
+    animation: cursorBlink 1s step-end infinite;
+    vertical-align: text-bottom;
+    margin-left: 2px;
+}
+
+@keyframes cursorBlink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
+
+/* ======================== */
+/*  File Transitions        */
+/* ======================== */
+.file-transition-enter {
+    opacity: 0;
+    transform: translateY(6px);
+}
+
+.file-transition-active {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.2s ease-out, transform 0.2s ease-out;
+}
+
+/* ======================== */
+/*  Tab Styles              */
+/* ======================== */
+.tab-close-btn {
+    opacity: 0;
+    transition: opacity 0.1s ease;
+}
+
+.tab-item:hover .tab-close-btn {
+    opacity: 1;
+}
+
+.tab-item.active .tab-close-btn {
+    opacity: 0.7;
+}
+
+.tab-item.active:hover .tab-close-btn {
+    opacity: 1;
+}
+
+/* ======================== */
+/*  Minimap                 */
+/* ======================== */
+.minimap-line {
+    height: 2px;
+    margin-bottom: 1px;
+    border-radius: 0;
+    background: rgba(212, 212, 212, 0.1);
+}
+
+.minimap-line.accent {
+    background: rgba(86, 156, 214, 0.2);
+}
+
+.minimap-line.str {
+    background: rgba(206, 145, 120, 0.15);
+}
+
+.minimap-line.cmt {
+    background: rgba(106, 153, 85, 0.15);
+}
+
+/* ======================== */
+/*  Mobile Overlay          */
+/* ======================== */
+.mobile-overlay {
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(4px);
+}
+
+/* ======================== */
+/*  Activity Bar Tooltip    */
+/* ======================== */
+.activity-tooltip {
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.15s ease;
+}
+
+.activity-icon-wrapper:hover .activity-tooltip {
+    opacity: 1;
+}
+
+/* ======================== */
+/*  Selection highlight     */
+/* ======================== */
+::selection {
+    background: #264f78;
+}
+
+/* Explorer item */
+.explorer-item {
+    transition: background-color 0.08s ease;
+}
+
+.explorer-item:hover {
+    background: #2a2d2e;
+}
+
+.explorer-item.active {
+    background: #37373d;
+}
