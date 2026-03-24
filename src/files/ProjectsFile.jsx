@@ -1,5 +1,5 @@
 import CodeLine from '../components/CodeLine';
-import { K, S, P, F, D } from '../components/SyntaxTokens';
+import { K, S, P, F, D, C } from '../components/SyntaxTokens';
 
 export default function ProjectsFile() {
     return (
