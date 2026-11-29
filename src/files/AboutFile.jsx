@@ -7,14 +7,14 @@ export default function AboutFile() {
             <CodeLine n={1} />
             <CodeLine n={2}><C>{'/**'}</C></CodeLine>
             <CodeLine n={3}><C>{' * @profile Aryan Diwakar'}</C></CodeLine>
-            <CodeLine n={4}><C>{' * @role AI and Software Engineer Trainee'}</C></CodeLine>
+            <CodeLine n={4}><C>{' * @role AI and Software Engineer'}</C></CodeLine>
             <CodeLine n={5}><C>{' * @location Pune, India'}</C></CodeLine>
             <CodeLine n={6}><C>{' */'}</C></CodeLine>
             <CodeLine n={7} />
             <CodeLine n={8}><K>const </K><P>developer</P><D>{' = {'}</D></CodeLine>
             <CodeLine n={9}>{'    '}<P>name</P><D>{': '}</D><S>{"'Aryan Diwakar'"}</S><D>,</D></CodeLine>
             <CodeLine n={10}>{'    '}<P>title</P><D>{': '}</D><S>{"'AI & Software Engineer'"}</S><D>,</D></CodeLine>
-            <CodeLine n={11}>{'    '}<P>company</P><D>{': '}</D><S>{"'Antridge Pvt. Ltd.'"}</S><D>,</D></CodeLine>
+            <CodeLine n={11}>{'    '}<P>company</P><D>{': '}</D><S>{"'ProximaAI LLP'"}</S><D>,</D></CodeLine>
             <CodeLine n={12}>{'    '}<P>top skills</P><D>{': ['}</D></CodeLine>
             <CodeLine n={13}>{'        '}<S>{"'Machine Learning'"}</S><D>,</D></CodeLine>
             <CodeLine n={14}>{'        '}<S>{"'Artificial Intelligence'"}</S><D>,</D></CodeLine>
@@ -41,7 +41,7 @@ export default function AboutFile() {
             <CodeLine n={35}><C>{'// description:'}</C></CodeLine>
             <CodeLine n={36}><C>{"// I'm an AI & Software Engineer capable of transforming"}</C></CodeLine>
             <CodeLine n={37}><C>{'// any kind of data—audio, image, or text—into robust'}</C></CodeLine>
-            <CodeLine n={38}><C>{'// applications. Currently at Antridge, I specialize in'}</C></CodeLine>
+            <CodeLine n={38}><C>{'// applications. Currently at ProximaAI, I specialize in'}</C></CodeLine>
             <CodeLine n={39}><C>{'// building intelligent systems that bridge the gap between'}</C></CodeLine>
             <CodeLine n={40}><C>{'// raw unstructured data and actionable insights.'}</C></CodeLine>
         </div>
