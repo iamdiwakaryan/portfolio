@@ -9,9 +9,10 @@ import {
 
 export default function StatusBar({ activeFile }) {
     return (
-        <div className="h-[22px] bg-vscode-statusbar flex items-center justify-between px-2 text-[11px] text-white select-none flex-shrink-0">
+        <div className="bg-vscode-statusbar flex-shrink-0 pb-[env(safe-area-inset-bottom,0px)]">
+        <div className="h-[22px] flex items-center justify-between px-1.5 sm:px-2 text-[11px] text-white select-none gap-2">
             {/* Left Section */}
-            <div className="flex items-center gap-3">
+            <div className="flex items-center gap-1.5 sm:gap-3 min-w-0">
                 {/* Branch */}
                 <span className="flex items-center gap-1 hover:bg-[rgba(255,255,255,0.12)] px-1.5 py-0.5 rounded cursor-pointer transition-colors">
                     <VscSourceControl className="w-3.5 h-3.5" />
@@ -40,7 +41,7 @@ export default function StatusBar({ activeFile }) {
             </div>
 
             {/* Right Section */}
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-1 sm:gap-2 min-w-0">
                 <span className="hover:bg-[rgba(255,255,255,0.12)] px-1.5 py-0.5 rounded cursor-pointer transition-colors hidden sm:inline">
                     Ln 1, Col 1
                 </span>
@@ -50,14 +51,15 @@ export default function StatusBar({ activeFile }) {
                 <span className="hover:bg-[rgba(255,255,255,0.12)] px-1.5 py-0.5 rounded cursor-pointer transition-colors hidden md:inline">
                     UTF-8
                 </span>
-                <span className="hover:bg-[rgba(255,255,255,0.12)] px-1.5 py-0.5 rounded cursor-pointer transition-colors">
+                <span className="hover:bg-[rgba(255,255,255,0.12)] px-1.5 py-0.5 rounded cursor-pointer transition-colors truncate max-w-[92px] sm:max-w-none">
                     {activeFile?.language || 'Plain Text'}
                 </span>
-                <span className="flex items-center gap-1.5">
+                <span className="hidden sm:flex items-center gap-1.5">
                     <VscFeedback className="w-3.5 h-3.5 hover:bg-[rgba(255,255,255,0.12)] rounded cursor-pointer transition-colors" />
                     <VscBell className="w-3.5 h-3.5 hover:bg-[rgba(255,255,255,0.12)] rounded cursor-pointer transition-colors" />
                 </span>
             </div>
+        </div>
         </div>
     );
 }

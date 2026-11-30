@@ -38,10 +38,10 @@ export default function Editor({ activeFile }) {
     }, [activeFile]);
 
     return (
-        <div className="flex-1 flex overflow-hidden bg-vscode-bg relative">
+        <div className="flex-1 flex overflow-hidden bg-vscode-bg relative min-w-0">
             {/* Main editor content */}
             <div
-                className={`flex-1 overflow-auto py-1 ${isFirstLoad && activeFile === 'about.js' ? 'typing-mode' : ''}`}
+                className={`flex-1 min-w-0 overflow-auto overscroll-contain py-1 ${isFirstLoad && activeFile === 'about.js' ? 'typing-mode' : ''}`}
                 key={renderKey}
             >
                 {FileComponent && <FileComponent />}

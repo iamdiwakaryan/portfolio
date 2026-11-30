@@ -15,12 +15,12 @@ export default function TitleBar({ activeFile, onMenuToggle }) {
             {/* Mobile Hamburger */}
             <button
                 onClick={onMenuToggle}
-                className="md:hidden flex flex-col gap-[3px] pl-3 pr-2 py-2 hover:bg-vscode-hover rounded"
+                className="md:hidden flex flex-col items-center justify-center gap-[3px] w-11 h-[30px] shrink-0 hover:bg-vscode-hover"
                 aria-label="Toggle menu"
             >
-                <span className="block w-3.5 h-[1.5px] bg-vscode-text" />
-                <span className="block w-3.5 h-[1.5px] bg-vscode-text" />
-                <span className="block w-3.5 h-[1.5px] bg-vscode-text" />
+                <span className="block w-4 h-[1.5px] bg-vscode-text" />
+                <span className="block w-4 h-[1.5px] bg-vscode-text" />
+                <span className="block w-4 h-[1.5px] bg-vscode-text" />
             </button>
 
             {/* Menu Items */}
@@ -36,8 +36,11 @@ export default function TitleBar({ activeFile, onMenuToggle }) {
             </div>
 
             {/* Title */}
-            <div className="flex-1 text-center text-[12px] text-vscode-textMuted truncate px-4">
-                {activeFile?.name || 'Welcome'} — Portfolio — Visual Studio Code
+            <div className="flex-1 min-w-0 text-center text-[12px] text-vscode-textMuted truncate px-2 sm:px-4">
+                <span className="sm:hidden">{activeFile?.name || 'Welcome'}</span>
+                <span className="hidden sm:inline">
+                    {activeFile?.name || 'Welcome'} — Portfolio — Visual Studio Code
+                </span>
             </div>
 
             {/* Window Controls (decorative) */}

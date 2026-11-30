@@ -57,7 +57,7 @@ export default function App() {
     const activeFileData = FILES.find((f) => f.id === activeFile) || FILES[0];
 
     return (
-        <div className="h-screen w-screen flex flex-col bg-vscode-bg overflow-hidden font-mono text-sm">
+        <div className="h-dvh w-full max-w-[100vw] flex flex-col bg-vscode-bg overflow-hidden font-mono text-sm">
             {/* Title Bar */}
             <TitleBar
                 activeFile={activeFileData}
@@ -65,7 +65,7 @@ export default function App() {
             />
 
             {/* Main Content Area */}
-            <div className="flex flex-1 overflow-hidden">
+            <div className="flex flex-1 min-h-0 overflow-hidden">
                 {/* Activity Bar */}
                 <ActivityBar
                     activeSection={activeSection}
@@ -82,7 +82,7 @@ export default function App() {
                 )}
 
                 {/* Editor Area */}
-                <div className="flex-1 flex flex-col overflow-hidden">
+                <div className="flex-1 flex flex-col overflow-hidden min-w-0">
                     <TabBar
                         openTabs={openTabs}
                         activeFile={activeFile}
@@ -103,7 +103,7 @@ export default function App() {
                     onClick={() => setMobileMenuOpen(false)}
                 >
                     <div
-                        className="absolute left-0 top-0 bottom-0 w-[260px] bg-vscode-sidebar border-r border-vscode-border animate-slideDown overflow-y-auto"
+                        className="absolute left-0 top-0 bottom-0 w-[min(280px,86vw)] bg-vscode-sidebar border-r border-vscode-border animate-slideDown overflow-y-auto pt-[env(safe-area-inset-top,0px)] pb-[env(safe-area-inset-bottom,0px)]"
                         onClick={(e) => e.stopPropagation()}
                     >
                         {/* Header */}
@@ -137,6 +137,15 @@ export default function App() {
                                     </button>
                                 ))}
                             </div>
+
+                            <a
+                                href="https://github.com/iamdiwakaryan"
+                                target="_blank"
+                                rel="noreferrer"
+                                className="mt-4 mx-2 flex items-center gap-2 px-4 py-2.5 text-[13px] text-vscode-text rounded hover:bg-vscode-hover"
+                            >
+                                GitHub
+                            </a>
                         </div>
                     </div>
                 </div>
