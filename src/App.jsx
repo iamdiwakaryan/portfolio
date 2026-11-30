@@ -3,6 +3,7 @@ import { FILES } from './data/files';
 import TitleBar from './components/TitleBar';
 import ActivityBar from './components/ActivityBar';
 import FileExplorer from './components/FileExplorer';
+import SearchSidebar from './components/SearchSidebar';
 import TabBar from './components/TabBar';
 import Editor from './components/Editor';
 import StatusBar from './components/StatusBar';
@@ -14,6 +15,7 @@ export default function App() {
     const [explorerOpen, setExplorerOpen] = useState(true);
     const [activeSection, setActiveSection] = useState('explorer');
     const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+    const [jump, setJump] = useState(null);
 
     const handleFileSelect = useCallback((fileId) => {
         setActiveFile(fileId);
@@ -42,8 +44,8 @@ export default function App() {
 
     const handleSidebarToggle = useCallback(
         (section) => {
-            if (section === 'explorer') {
-                if (activeSection === 'explorer') {
+            if (section === 'explorer' || section === 'search') {
+                if (activeSection === section) {
                     setExplorerOpen((prev) => !prev);
                 } else {
                     setExplorerOpen(true);
@@ -81,6 +83,15 @@ export default function App() {
                     />
                 )}
 
+                {explorerOpen && activeSection === 'search' && (
+                    <SearchSidebar
+                        onResultSelect={(fileId, line) => {
+                            handleFileSelect(fileId);
+                            setJump({ fileId, line, at: Date.now() });
+                        }}
+                    />
+                )}
+
                 {/* Editor Area */}
                 <div className="flex-1 flex flex-col overflow-hidden min-w-0">
                     <TabBar
@@ -89,7 +100,7 @@ export default function App() {
                         onTabSelect={handleFileSelect}
                         onTabClose={handleTabClose}
                     />
-                    <Editor activeFile={activeFile} />
+                    <Editor activeFile={activeFile} jump={jump} />
                 </div>
             </div>
 

@@ -1,6 +1,7 @@
 export default function CodeLine({ n, children }) {
     return (
         <div
+            id={`line-${n}`}
             className="code-line-animated flex items-start leading-[22px] min-h-[22px] hover:bg-vscode-lineHighlight group"
             style={{ '--line-index': n }}
         >

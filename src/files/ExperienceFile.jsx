@@ -7,7 +7,7 @@ export default function ExperienceFile() {
             <CodeLine n={1}><H>{'# Experience'}</H></CodeLine>
             <CodeLine n={2} />
             <CodeLine n={3}><H>{'## ProximaAI LLP'}</H></CodeLine>
-            <CodeLine n={4}><Tx>{'AI and Software Engineer | April 2026 – Present | Pune, Maharashtra'}</Tx></CodeLine>
+            <CodeLine n={4}><Tx>{'AI and Software Engineer | April 2026 – Present | Remote | Pune, Maharashtra'}</Tx></CodeLine>
             <CodeLine n={5} />
             <CodeLine n={6}><H>{'### Edusense'}</H></CodeLine>
             <CodeLine n={7} />
@@ -22,7 +22,7 @@ export default function ExperienceFile() {
             <CodeLine n={16}>{'     '}<Tx>{'multi-gigabyte document streams.'}</Tx></CodeLine>
             <CodeLine n={17} />
             <CodeLine n={18}><H>{'## Antridge Pvt. Ltd.'}</H></CodeLine>
-            <CodeLine n={19}><Tx>{'AI and Software Engineer Trainee | July 2025 – March 2026 | Pune, Maharashtra'}</Tx></CodeLine>
+            <CodeLine n={19}><Tx>{'AI and Software Engineer Trainee | July 2025 – March 2026 | Remote | Pune, Maharashtra'}</Tx></CodeLine>
             <CodeLine n={20} />
             <CodeLine n={21}><H>{'### Ad CRM: Multimodal Document Intelligence'}</H></CodeLine>
             <CodeLine n={22} />
@@ -67,7 +67,7 @@ export default function ExperienceFile() {
             <CodeLine n={61}>{'     '}<Tx>{'(If/Else nodes) and human-in-the-loop validation workflows.'}</Tx></CodeLine>
             <CodeLine n={62} />
             <CodeLine n={63}><H>{'## Perpetualblock Pvt. Ltd. (Partex AI)'}</H></CodeLine>
-            <CodeLine n={64}><Tx>{'Data Science Intern | May – July 2024 | Pune, Maharashtra'}</Tx></CodeLine>
+            <CodeLine n={64}><Tx>{'Data Science Intern | May – July 2024 | On-Site | Pune, Maharashtra'}</Tx></CodeLine>
             <CodeLine n={65} />
             <CodeLine n={66}><M>{'- '}</M><Tx>{'Solved multi-label classification challenges by optimizing audio feature'}</Tx></CodeLine>
             <CodeLine n={67}><Tx>{'  extraction (Librosa), achieving a 10% accuracy boost in predicting top-3'}</Tx></CodeLine>

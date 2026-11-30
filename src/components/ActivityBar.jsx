@@ -2,16 +2,16 @@ import {
     VscFiles,
     VscSearch,
     VscSourceControl,
-    VscExtensions,
     VscAccount,
     VscSettingsGear,
 } from 'react-icons/vsc';
+import { FaLinkedin } from 'react-icons/fa';
 
 const TOP_ICONS = [
     { id: 'explorer', icon: VscFiles, label: 'Explorer' },
     { id: 'search', icon: VscSearch, label: 'Search' },
     { id: 'git', icon: VscSourceControl, label: 'Source Control', url: 'https://github.com/iamdiwakaryan' },
-    { id: 'extensions', icon: VscExtensions, label: 'Extensions' },
+    { id: 'linkedin', icon: FaLinkedin, label: 'LinkedIn', url: 'https://www.linkedin.com/in/aryan-diwakar-a11b262b5/' },
 ];
 
 const BOTTOM_ICONS = [

@@ -8,7 +8,7 @@ export default function AboutFile() {
             <CodeLine n={2}><C>{'/**'}</C></CodeLine>
             <CodeLine n={3}><C>{' * @profile Aryan Diwakar'}</C></CodeLine>
             <CodeLine n={4}><C>{' * @role AI and Software Engineer'}</C></CodeLine>
-            <CodeLine n={5}><C>{' * @location Pune, India'}</C></CodeLine>
+            <CodeLine n={5}><C>{' * @location Noida, India'}</C></CodeLine>
             <CodeLine n={6}><C>{' */'}</C></CodeLine>
             <CodeLine n={7} />
             <CodeLine n={8}><K>const </K><P>developer</P><D>{' = {'}</D></CodeLine>

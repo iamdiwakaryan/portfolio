@@ -13,7 +13,7 @@ const FILE_COMPONENTS = {
     'contact.ts': ContactFile,
 };
 
-export default function Editor({ activeFile }) {
+export default function Editor({ activeFile, jump }) {
     const [renderKey, setRenderKey] = useState(0);
     const [isFirstLoad, setIsFirstLoad] = useState(true);
 
@@ -25,6 +25,16 @@ export default function Editor({ activeFile }) {
         const timer = setTimeout(() => setIsFirstLoad(false), 2000);
         return () => clearTimeout(timer);
     }, []);
+
+    useEffect(() => {
+        if (!jump || jump.fileId !== activeFile || jump.line == null) return;
+        const el = document.getElementById(`line-${jump.line}`);
+        if (!el) return;
+        el.scrollIntoView({ block: 'center' });
+        el.classList.add('bg-vscode-selection');
+        const timer = setTimeout(() => el.classList.remove('bg-vscode-selection'), 1600);
+        return () => clearTimeout(timer);
+    }, [jump, activeFile, renderKey]);
 
     const FileComponent = FILE_COMPONENTS[activeFile];
 
